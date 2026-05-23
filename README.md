@@ -53,8 +53,8 @@ SQL View-based analytics dashboard displaying:
 |------------|---------|
 | PHP | Backend Development |
 | MySQL | Database Management |
-| HTML5 | Structure |
-| CSS3 | Styling |
+| HTML | Structure |
+| CSS | Styling |
 | XAMPP | Local Server Environment |
 | phpMyAdmin | Database Administration |
 
